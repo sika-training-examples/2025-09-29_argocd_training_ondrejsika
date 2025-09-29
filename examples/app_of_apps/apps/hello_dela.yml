@@ -23,3 +23,4 @@ spec:
       valuesObject:
         TEXT: Hello Dela
         replicas: 2
+        host: dela.lab0.sikademo.com
