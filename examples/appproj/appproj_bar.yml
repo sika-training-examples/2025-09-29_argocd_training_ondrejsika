@@ -17,7 +17,7 @@ spec:
     - '*'
     duration: 10m
     kind: allow
-    schedule: 18 * * * *
+    schedule: 22 * * * *
     timeZone: UTC
     manualSync: false
     manualSync: true

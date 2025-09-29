@@ -1,4 +1,4 @@
 hello-world:
-  replicas: 4
+  replicas: 2
   host: hello3.lab0.sikademo.com
-  TEXT: "Sync Window"
+  TEXT: "Sync Window!!!"
