@@ -18,6 +18,9 @@ spec:
           ports:
             - name: http
               containerPort: 80
+          env:
+            - name: COLOR
+              value: orange
           resources:
             requests:
               cpu: 20m
