@@ -23,4 +23,5 @@ spec:
     helm:
       releaseName: package
       valuesObject:
+        host: hello2.lab0.sikademo.com
         replicas: 3

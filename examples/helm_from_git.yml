@@ -22,4 +22,5 @@ spec:
     path: charts/hello-world
     helm:
       valuesObject:
+        host: hello.lab0.sikademo.com
         replicas: 3
