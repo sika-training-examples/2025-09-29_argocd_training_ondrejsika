@@ -9,5 +9,5 @@ spec:
     server: https://kubernetes.default.svc
     namespace: default
   source:
+    repoURL: https://gitlab.sikademo.com/training/ondrejsika.git
     path: examples/manifests
-    repoURL: https://github.com/ondrejsika/argocd-training.git

@@ -18,7 +18,7 @@ spec:
     syncOptions:
       - PruneLast=true
   source:
-    repoURL: https://github.com/ondrejsika/argocd-training.git
+    repoURL: https://gitlab.sikademo.com/training/ondrejsika.git
     path: examples/app_of_apps/apps
     directory:
       recurse: true
