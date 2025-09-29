@@ -15,6 +15,6 @@ spec:
         command:
           - /bin/bash
           - -c
-          - slu ondrejsika dogasay "Done, Good Job!"
+          - slu ondrejsika dogsay "Done, Good Job!"
       restartPolicy: Never
   backoffLimit: 0

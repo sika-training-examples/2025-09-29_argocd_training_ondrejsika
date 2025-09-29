@@ -15,6 +15,6 @@ spec:
         command:
           - /bin/bash
           - -c
-          - slu ondrejsika dogasay "PreSync hook"
+          - slu ondrejsika dogsay "PreSync hook"
       restartPolicy: Never
   backoffLimit: 0
