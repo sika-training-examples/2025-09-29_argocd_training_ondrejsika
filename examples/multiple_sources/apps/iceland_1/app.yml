@@ -21,6 +21,6 @@ spec:
       path: charts/one-image
       helm:
         valueFiles:
-        - $values/apps/iceland_1/values.yml
+        - $values/examples/multiple_sources/apps/iceland_1/values.yml
     - repoURL: https://gitlab.sikademo.com/training/ondrejsika.git
       ref: values
