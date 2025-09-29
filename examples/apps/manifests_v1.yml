@@ -7,7 +7,11 @@ spec:
   project: default
   destination:
     server: https://kubernetes.default.svc
-    namespace: default
+    namespace: example
+  syncPolicy:
+    automated: {}
+    syncOptions:
+      - CreateNamespace=true
   source:
     repoURL: https://gitlab.sikademo.com/training/ondrejsika.git
     path: examples/manifests
