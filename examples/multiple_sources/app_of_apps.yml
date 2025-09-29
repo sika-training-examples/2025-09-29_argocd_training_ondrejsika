@@ -15,7 +15,7 @@ spec:
       prune: true
       selfHeal: true
   source:
-    path: ./training/examples/multiple_sources/apps
+    path: ./examples/multiple_sources/apps
     repoURL: https://gitlab.sikademo.com/training/ondrejsika.git
     directory:
       recurse: true
